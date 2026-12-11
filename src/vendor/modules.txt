@@ -55,16 +55,17 @@ github.com/cpuguy83/go-md2man/v2/md2man
 ## explicit; go 1.18
 github.com/cyphar/filepath-securejoin
 github.com/cyphar/filepath-securejoin/internal/consts
-# github.com/diskfs/go-diskfs v1.9.4
+# github.com/diskfs/go-diskfs v1.9.5
 ## explicit; go 1.25.0
 github.com/diskfs/go-diskfs
 github.com/diskfs/go-diskfs/backend
 github.com/diskfs/go-diskfs/backend/file
 github.com/diskfs/go-diskfs/disk
 github.com/diskfs/go-diskfs/filesystem
+github.com/diskfs/go-diskfs/filesystem/erofs
 github.com/diskfs/go-diskfs/filesystem/ext4
 github.com/diskfs/go-diskfs/filesystem/ext4/crc
-github.com/diskfs/go-diskfs/filesystem/ext4/md4
+github.com/diskfs/go-diskfs/filesystem/ext4/md
 github.com/diskfs/go-diskfs/filesystem/fat12
 github.com/diskfs/go-diskfs/filesystem/fat16
 github.com/diskfs/go-diskfs/filesystem/fat32
@@ -114,7 +115,7 @@ github.com/gorilla/securecookie
 # github.com/gorilla/websocket v1.5.3
 ## explicit; go 1.12
 github.com/gorilla/websocket
-# github.com/klauspost/compress v1.20.2
+# github.com/klauspost/compress v1.20.3
 ## explicit; go 1.25
 github.com/klauspost/compress
 github.com/klauspost/compress/flate
